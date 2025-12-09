@@ -1,0 +1,14 @@
+C:\E\Taet2ifelse\Taet2ifelse\bin\Debug\net8.0\Taet2ifelse.exe
+C:\E\Taet2ifelse\Taet2ifelse\bin\Debug\net8.0\Taet2ifelse.deps.json
+C:\E\Taet2ifelse\Taet2ifelse\bin\Debug\net8.0\Taet2ifelse.runtimeconfig.json
+C:\E\Taet2ifelse\Taet2ifelse\bin\Debug\net8.0\Taet2ifelse.dll
+C:\E\Taet2ifelse\Taet2ifelse\bin\Debug\net8.0\Taet2ifelse.pdb
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\Taet2ifelse.GeneratedMSBuildEditorConfig.editorconfig
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\Taet2ifelse.AssemblyInfoInputs.cache
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\Taet2ifelse.AssemblyInfo.cs
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\Taet2ifelse.csproj.CoreCompileInputs.cache
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\Taet2ifelse.dll
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\refint\Taet2ifelse.dll
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\Taet2ifelse.pdb
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\Taet2ifelse.genruntimeconfig.cache
+C:\E\Taet2ifelse\Taet2ifelse\obj\Debug\net8.0\ref\Taet2ifelse.dll
